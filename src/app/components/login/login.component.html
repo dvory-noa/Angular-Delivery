@@ -1,0 +1,80 @@
+<!-- <p>login works!</p>
+<input type="text"  [(ngModel)]="id" placeholder="enter your id">
+<input type="text"  [(ngModel)]=password placeholder="enter your password">
+<button (click)="checkUserDetails()">enter to check your details</button> -->
+
+  <header>
+    <h1>ברוך הבא לאתר המשלוחים שלנו</h1>
+    <p>אנא הזן את תעודת הזהות שלך כדי להתחיל את ההזמנה.</p>
+  </header>
+
+  <main>
+
+    <form (ngSubmit)="onSubmitLogin()" #loginForm="ngForm">
+      <label for="login-id-number">תעודת זהות:</label>
+      <input 
+        type="text" 
+        id="login-id-number" 
+        name="idNumber" 
+        [(ngModel)]="id" 
+        placeholder="הכנס תעודת זהות" 
+        required
+      />
+
+      <label for="password">סיסמא:</label>
+      <input 
+        type="password" 
+        id="password" 
+        name="password" 
+        [(ngModel)]="password" 
+        placeholder="הכנס סיסמא" 
+        required
+      />
+
+      <button type="submit">התחבר</button>
+    </form>
+<!-- 
+    <form (ngSubmit)="onSubmitRegister()" #registerForm="ngForm">
+      <label for="full-name">שם מלא:</label>
+      <input 
+        type="text" 
+        id="full-name" 
+        name="fullName" 
+        [(ngModel)]="register.fullName" 
+        placeholder="הכנס שם מלא" 
+        required
+      />
+
+      <label for="email">אימייל:</label>
+      <input 
+        type="email" 
+        id="email" 
+        name="email" 
+        [(ngModel)]="register.email" 
+        placeholder="הכנס אימייל" 
+        required
+      />
+
+      <label for="register-id-number">תעודת זהות:</label>
+      <input 
+        type="text" 
+        id="register-id-number" 
+        name="idNumber" 
+        [(ngModel)]="register.idNumber" 
+        placeholder="הכנס תעודת זהות" 
+        required
+      />
+
+      <label for="register-password">סיסמא:</label>
+      <input 
+        type="password" 
+        id="register-password" 
+        name="password" 
+        [(ngModel)]="register.password" 
+        placeholder="הכנס סיסמא" 
+        required
+      />
+
+      <button type="submit">הרשם</button>
+    </form>
+  </main> -->

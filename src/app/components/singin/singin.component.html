@@ -1,0 +1,232 @@
+<!-- <p>singin works!</p>
+<form action="" (submit)="print()">
+    <input type="text" [(ngModel)]="newCustomer.id" placeholder="enter your id" require="true" [ngModelOptions]="{standalone: true}">
+    <input type="text" [(ngModel)]="newCustomer.firstName" placeholder="enter your firstName" required>
+    <input type="text" [(ngModel)]="newCustomer.lastName" placeholder="enter your lastName" required>
+    <input type="text" [(ngModel)]="newCustomer.phone" placeholder="enter your phone" required>
+
+    <label name="area">area</label>
+    <select id="mySelect" name="area" [(ngModel)]="newCustomer.area_id" required>
+        <option>בחר אזור</option>
+        <option *ngFor="let c of customer.area" value={{c.id}}>{{c.name}}</option>
+    </select>
+    <button>clickme</button>
+</form> -->
+
+<!-- Example 1: <input [(ngModel)]="person.firstName" name="first">
+Example 2: <input [(ngModel)]="person.firstName" > -->
+
+<!----
+<header>
+    <h1>ברוך הבא לאתר המשלוחים שלנו</h1>
+    <p>אנא הזן את פרטיך האישיים כדי להרשם.</p>
+  </header>
+
+  <main>
+    <form (submit)="onSubmitRegister()" #registerForm="ngForm" novalidate>
+      <label for="firstname">שם פרטי:</label>
+      <input
+        type="text"
+        id="first-name"
+        name="firstname"
+        [(ngModel)]="newCustomer.firstName"
+        #firstName="ngModel"
+
+        placeholder="הכנס שם מלא"
+        required
+        minlength="2"
+      />
+
+      <div *ngIf="firstNamee.invalid && firstName.touched" class="error">
+        <span *ngIf="firstName.errors?.['required']">שם מלא הוא שדה חובה.</span>
+         <span *ngIf="firstName.errors?.['minlength']">שם מלא חייב להכיל לפחות 2 תווים.</span>
+       </div> 
+      <label for="last-name">שם משפחה:</label>
+      <input
+        type="text"
+        id="last-name"
+        name="lastName"
+        [(ngModel)]="newCustomer.lastName"
+        #lastname="ngModel"
+        placeholder="הכנס שם משפחה"
+        required
+        minlength="2"
+      />
+    
+      <label name="area">בחר אזור</label>
+      <select id="mySelect" name="area" [(ngModel)]="newCustomer.area_id" required>
+                בחר אזור
+         
+          <option *ngFor="let c of customer.area" value={{c.id}}>{{c.name}}</option>
+      </select>
+   
+
+      <!-- <label for="email">אימייל:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        [(ngModel)]="newCustomer.firstName"
+        #email="ngModel"
+        placeholder="הכנס אימייל"
+        required
+        email
+      />
+      <div *ngIf="email.invalid && email.touched" class="error">
+        <span *ngIf="email.errors?.required">אימייל הוא שדה חובה.</span>
+        <span *ngIf="email.errors?.email">אימייל לא חוקי.</span>
+      </div> -->
+
+      <!-- <label for="register-id-number">תעודת זהות:</label> -->
+      <!-- <input
+        type="text"
+        id="register-id-number"
+        name="id"
+        [(ngModel)]="newCustomer.id"
+        #idNumber="ngModel"
+        placeholder="הכנס תעודת זהות"
+        required
+        pattern="^[0-9]{9}$"
+      />
+      <div *ngIf="idNumber.invalid && idNumber.touched" class="error">
+        <span *ngIf="idNumber.errors?.['required']">תעודת זהות היא שדה חובה.</span>
+        <span *ngIf="idNumber.errors?.['pattern']">תעודת זהות חייבת להכיל 9 ספרות.</span>
+      </div>
+      <label for="register-password">סיסמא:</label>
+      <input
+        type="password"
+        id="register-password"
+        name="register-password"
+        [(ngModel)]="newCustomer.password"
+        placeholder="הכנס סיסמא"
+        required
+        minlength="6" -->
+      />
+      <!-- <div *ngIf="newCustomer.password.invalid" class="error">
+ <span *ngIf="newCustomer.password?.required">סיסמא היא שדה חובה.</span>   -->
+       <!-- <span *ngIf="newCustomer.password?.length">סיסמא חייבת להכיל לפחות 6 תווים.</span> -->
+     <!-- </div>  -->
+<!--       
+      <label for="register-phone">טלפון:</label>
+      <input
+        type="text"
+        id="register-phone"
+        name="phone"
+        [(ngModel)]="newCustomer.phone"
+        placeholder="הכנס מספר טלפון"
+        required
+        minlength="8"
+      />
+      
+  
+      <button type="submit" [disabled]="registerForm.invalid">הרשם</button>
+    </form>
+  </main>-->
+  <header>
+  <h1>ברוך הבא לאתר המשלוחים שלנו</h1>
+  <p>אנא הזן את פרטיך האישיים כדי להרשם.</p>
+</header>
+
+<main>
+  <form (submit)="onSubmitRegister()" #registerForm="ngForm" novalidate>
+    <!-- שם פרטי -->
+    <label for="first-name">שם פרטי:</label>
+    <input
+      type="text"
+      id="first-name"
+      name="firstname"
+      [(ngModel)]="newCustomer.firstName"
+      #firstName="ngModel"
+      placeholder="הכנס שם מלא"
+      required
+      minlength="2"
+    />
+    <div *ngIf="firstName.invalid && firstName.touched" class="error">
+      <span *ngIf="firstName.errors?.['required']">שם מלא הוא שדה חובה.</span>
+      <span *ngIf="firstName.errors?.['minlength']">שם מלא חייב להכיל לפחות 2 תווים.</span>
+    </div> 
+
+    <!-- שם משפחה -->
+    <label for="last-name">שם משפחה:</label>
+    <input
+      type="text"
+      id="last-name"
+      name="lastName"
+      [(ngModel)]="newCustomer.lastName"
+      #lastName="ngModel"
+      placeholder="הכנס שם משפחה"
+      required
+      minlength="2"
+    />
+    <div *ngIf="lastName.invalid && lastName.touched" class="error">
+      <span *ngIf="lastName.errors?.['required']">שם משפחה הוא שדה חובה.</span>
+      <span *ngIf="lastName.errors?.['minlength']">שם משפחה חייב להכיל לפחות 2 תווים.</span>
+    </div>
+
+    <!-- אזור -->
+    <label for="area">בחר אזור</label>
+    <select id="mySelect" name="area" [(ngModel)]="newCustomer.area_id" #area="ngModel" required>
+      <option>בחר אזור</option>
+      <option *ngFor="let c of customer.area" [value]="c.id">{{c.name}}</option>
+    </select>
+    <div *ngIf="area.invalid && area.touched" class="error">
+      <span *ngIf="area.errors?.['required']">הבחירה באזור היא שדה חובה.</span>
+    </div>
+
+    <!-- תעודת זהות -->
+    <label for="register-id-number">תעודת זהות:</label>
+    <input
+      type="text"
+      id="register-id-number"
+      name="id"
+      [(ngModel)]="newCustomer.id"
+      #idNumber="ngModel"
+      placeholder="הכנס תעודת זהות"
+      required
+      pattern="^[0-9]{9}$"
+    />
+    <div *ngIf="idNumber.invalid && idNumber.touched" class="error">
+      <span *ngIf="idNumber.errors?.['required']">תעודת זהות היא שדה חובה.</span>
+      <span *ngIf="idNumber.errors?.['pattern']">תעודת זהות חייבת להכיל 9 ספרות.</span>
+    </div>
+
+    <!-- סיסמא -->
+    <label for="register-password">סיסמא:</label>
+    <input
+      type="password"
+      id="register-password"
+      name="register-password"
+      [(ngModel)]="newCustomer.password"
+      #password="ngModel"
+      placeholder="הכנס סיסמא"
+      required
+      minlength="6"
+    />
+    <div *ngIf="idNumber.invalid && idNumber.touched" class="error">
+      <span *ngIf="password.errors?.['required']">סיסמא היא שדה חובה.</span>
+      <span *ngIf="password.errors?.['minlength']">הסיסמא חייבת להכיל לפחות 6 תווים.</span>
+    </div>
+
+    <!-- טלפון -->
+    <label for="register-phone">טלפון:</label>
+    <input
+      type="text"
+      id="register-phone"
+      name="phone"
+      [(ngModel)]="newCustomer.phone"
+      #phone="ngModel"
+
+      placeholder="הכנס מספר טלפון"
+      required
+      minlength="8"
+    />
+    <div *ngIf="idNumber.invalid && idNumber.touched" class="error">
+      <span *ngIf="phone.errors?.['required']">טלפון הוא שדה חובה.</span>
+      <span *ngIf="phone.errors?.['minlength']">טלפון חייב להיות באורך של לפחות 8 תווים.</span>
+    </div>
+
+    <!-- כפתור שליחה -->
+    <button type="submit" [disabled]="registerForm.invalid">הרשם</button>
+  </form>
+</main>
+

@@ -1,0 +1,35 @@
+form input[type="text"],
+form input[type="password"],
+select
+{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+ label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1.1em;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+ button:hover {
+    background-color: #e6b800;
+}
+div{
+    width: 25%;
+    margin:0 45% 0 25% ;
+}

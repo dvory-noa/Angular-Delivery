@@ -1,0 +1,146 @@
+footer {
+    margin-top: 30px;
+    font-size: 1em;
+    color: #555;
+}
+*{
+    text-align: center;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    text-align: left;
+  }
+
+  input.ng-touched.ng-invalid {
+    border-color: red;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+header {
+    background-color: #ffcc00;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2em;
+    color: #333;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* display: inline-block; */
+    max-width: 400px;
+    width: 100%;
+    margin:50px auto
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1.1em;
+}
+
+form input[type="text"],
+form input[type="password"],
+select
+{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #e6b800;
+}
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  /* Animations for input fields */
+  .input-animation {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .input-animation:focus {
+    border-color: #ff6f61;
+    box-shadow: 0 0 8px rgba(255, 111, 97, 0.5);
+  }
+
+footer {
+    margin-top: 30px;
+    font-size: 1em;
+    color: #555;
+  text-align:end;
+   
+}
+
+/* הגדר את ה-body וה-html לגובה מלא */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* הפוך את הדף ל-flexbox כדי למקם את התוכן */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* הדף יתפוס את כל הגובה האפשרי, כך שה-footer יxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxית */
+.main-content {
+  flex-grow: 1;
+}
+
+/* עיצוב ה-footer */
+/* footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+} */

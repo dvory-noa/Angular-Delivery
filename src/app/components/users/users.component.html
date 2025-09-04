@@ -1,0 +1,69 @@
+<!-- <p>customers works!</p>
+<div>
+  <p *ngFor="let c of currentOrders">
+    {{c.id}}{{c.isDone}} -->
+<!-- <fieldset>i
+    <legend>is done</legend> -->
+<!--   
+    is the packet was done -->
+<!-- <label for="done">done</label> -->
+<!-- <input type="checkbox" name="isDone" value="c.isDone" id="done" [disabled]="isdis" (change)="dis()" /> -->
+<!--  -->
+<!-- </p> -->
+<!-- <input type="checkbox" name="isDone" value="true" (change)="isDone(c.id)"> -->
+<!-- </div> -->
+<!-- </fieldset> -->
+
+
+<header>
+  <h1>ברוך הבא לאתר המשלוחים שלנו</h1>
+<p>להלן פרטי ההזמנות שלך אשר אותם במידה ונשלחו</p>
+</header>
+
+
+<table>
+  <thead>
+    <tr>
+      <th>קוד הזמנה</th>
+      <th  *ngIf="currentUser == 'deliver_id' ; else cPhone">  טל לקוח</th>
+      <ng-template #cPhone>
+        <th>טל שליח</th>
+      </ng-template>
+     
+      <th>אזור הזמנה</th>
+      <th>נשלח</th>
+      <th>תאריך הזמנה</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let order of orders.currentOrders;;let i= index">
+
+      <td>{{ order.id }}</td>
+      <!-- <td  *ngIf="currentUser == 'customer_id'  ; else ShowDiff2">{{order.customer_id }}</td>
+      <ng-template #ShowDiff2>
+        <td>{{phoneOfCustomer(i)}}</td>
+      </ng-template> -->
+      <!-- <td>{{phoneOfDeliver(i)}}</td> -->
+      <td *ngIf="currentUser == 'deliver_id' ; else ShowDiff">{{phoneOfCustomer(i)}}</td>
+      <!-- <td>{{ order.area_id}}</td> -->
+      <ng-template #ShowDiff>
+        <td>{{phoneOfDeliver(i)}}</td>
+      </ng-template>
+
+
+      <td>{{ nameOfArea(i)}}</td>
+      <td>
+        <label>
+          נשלח
+          <input (change)="isShipped(order.id)" type="checkbox" name="termsAccepted" [(ngModel)]="order.isDone"
+            [checked]="order.isDone" [disabled]="order.isDone" />
+        </label>
+      </td>
+      <td>{{ order.date_order | date:' d/ M/ y'}}</td>
+
+    
+    </tr>
+  </tbody>
+  <a *ngIf="currentUser=='customer_id'" routerLink="addOrder">add new order</a>
+</table>
+  <router-outlet></router-outlet>

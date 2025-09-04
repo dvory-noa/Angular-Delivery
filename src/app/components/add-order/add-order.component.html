@@ -1,0 +1,12 @@
+<div>
+<!-- <p>{{newOrder.date_order|date:'d/ M/ y'}}</p> -->
+<label for="area">בחר גודל חבילה</label>
+<select id="area" name="size" [(ngModel)]="id_orderType" required>
+בחר גודל חבילה
+
+<option *ngFor="let t of types.orderTypes" value={{t.id}}>{{t.car}}</option>
+</select>
+ <button (click)="addNewOrder()">add new order</button>
+ <!-- <div> {{num| currency:' USD'}} -->
+
+ </div>
